@@ -1,0 +1,2 @@
+# servidoresmine
+tijuquinha server
